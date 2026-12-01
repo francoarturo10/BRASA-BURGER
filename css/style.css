@@ -1,0 +1,101 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #faf6f2;
+    color: #222;
+}
+
+header {
+    background: #181818;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    color: #e84a27;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+nav a {
+    color: #fff;
+    margin: 0 12px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #e84a27;
+}
+
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+main h2 {
+    margin-bottom: 15px;
+}
+
+.banner {
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .1);
+}
+
+.banner img {
+    width: 100%;
+    max-width: 500px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 8px;
+    background: #ddd;
+}
+
+.banner h2 {
+    margin: 20px 0 10px;
+}
+
+button {
+    margin-top: 15px;
+    padding: 10px 22px;
+    background: #e84a27;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.platos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.plato {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .1);
+}
+
+.plato h3 {
+    color: #e84a27;
+    margin-bottom: 8px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #777;
+}
